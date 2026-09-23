@@ -71,4 +71,5 @@ These pages can provide detailed documentation for individual assessments, devel
 
 **Purpose:** Project documentation and Git/GitHub learning
 
+This Wiki is being developed as part of my GitHub Foundations learning journey.
 ## godpasdemtech ...learning and earning
